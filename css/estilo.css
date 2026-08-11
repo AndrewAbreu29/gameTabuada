@@ -1,0 +1,113 @@
+html, body, .capa{
+    height:100%;
+}
+.capa{
+    display: table;
+    width:100%;
+}
+.botao-capa{
+    text-align: center;
+    display: table-cell;
+    vertical-align: middle;
+}
+.botaoInicial{
+    width:150px;
+    margin-bottom:100px;
+    cursor:pointer;
+}
+.btn{
+    margin-top:20px;
+}
+body.game{
+    background-color:#fffeeb;
+}
+body{
+    background-color:#ff8d8e;
+}
+body.tabuada{
+    background-color:#fffeeb;
+}
+pre{
+    font-size:50px;
+    font-weight:10px;
+}
+.logo{
+    text-align:center;
+}
+.titulo-index{
+    color:white;
+    font-family: Impact,Haettenschweiler,Franklin Gothic Bold,Charcoal,Helvetica Inserat,Bitstream Vera Sans Bold,Arial Black,sans serif;
+}
+.titulo-game{
+    color:#c781b1;
+    text-align:center;
+    font-family: Impact,Haettenschweiler,Franklin Gothic Bold,Charcoal,Helvetica Inserat,Bitstream Vera Sans Bold,Arial Black,sans serif; 
+}
+.titulo-tabuada{
+    color:#c781b1;
+    text-align:center;
+    font-family: Impact,Haettenschweiler,Franklin Gothic Bold,Charcoal,Helvetica Inserat,Bitstream Vera Sans Bold,Arial Black,sans serif; 
+}
+.resposta{
+    font-family: Impact,Haettenschweiler,Franklin Gothic Bold,Charcoal,Helvetica Inserat,Bitstream Vera Sans Bold,Arial Black,sans serif; 
+    color:#4dbcd8;
+    margin-top:50px;
+    margin-bottom:200px;
+}
+.resposta-tabuada{
+    font-family: Impact,Haettenschweiler,Franklin Gothic Bold,Charcoal,Helvetica Inserat,Bitstream Vera Sans Bold,Arial Black,sans serif;
+    margin-bottom:200px;
+}
+#logo{
+    width:150px;
+}
+.botoes{
+    width:100px;
+    margin-bottom:50px;
+    cursor:pointer;
+}
+.botao-retorno{
+    width:80px;
+    position:absolute;
+    left:80px;
+    top:40px;
+    cursor: pointer;
+}
+.colu{
+    text-align:center;
+}
+.img{
+    width:100px;
+    margin-bottom:20px;
+}
+.sinais{
+    width:50px;
+}
+.igual{
+    width:70px;
+    cursor: pointer;
+}
+@media screen and (max-width:500px){
+    .botao-retorno{
+        width:50px;
+        position:absolute;
+        left:35px;
+        top:55px;
+        cursor: pointer;
+    }
+}
+@media screen and (max-width:500px){
+    pre{
+        font-size:20px;
+        font-weight:10px;
+    }
+}
+@media screen and (max-width: 500px){
+    .img{
+        width:60px;
+        margin-bottom:20px;
+    }
+    .sinais{
+        width:35px;
+    }
+}

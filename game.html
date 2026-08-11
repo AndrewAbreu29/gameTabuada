@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="img/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="css/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/estilo.css" />
+    <title>Jogo da Tabuada - Game</title>
+</head>
+<body class="game">
+    <!--Botões-->
+    <div class="container">
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/Botões/retorno.png" class="botao-retorno" />
+            </a>
+            <img src="img/Logo.png" id="logo">
+        </div>
+        <hr />
+        <div class="row">
+            <h1 class="titulo-game">Game</h1>
+            <div class="colu col-xs-6">
+                <img src="img/Botões/Cálculo/Mais.png" id="inSoma" class="botoes" alt="Soma">
+            </div>
+            <div class="colu col-xs-6">
+                <img src="img/Botões/Cálculo/Menos.png" id="inSubtracao"  class="botoes" alt="Subtração" />
+            </div>
+        </div>
+        <div class="row">
+            <div class="colu col-xs-6">
+                <img src="img/Botões/Cálculo/Multiplicação.png" id="inMultiplicacao" class="botoes" alt="Multiplicação" />
+            </div>
+            <div class="colu col-xs-6">
+                <img src="img/Botões/Cálculo/Divisão.png" id="inDivisao" class="botoes" alt="Divisão" />
+            </div>
+        </div>
+    </div>
+    
+
+    <!--Tabuada Interativa-->
+
+    <div class="container">
+        <hr />
+        <div class="row">
+            <div class="colu col-md-12">
+                <div id="soma" style="display:none;">
+                    <h2 class="titulo-game">Soma</h2>
+                    <img id="num1s" src="" class="img"/>
+
+                    <img src="img/Botões/Cálculo/Mais.png" class="img sinais">
+
+                    <img id="num2s" src="" class="img">
+                    <p>
+                        <input type="number" id="inRespostas" placeholder="Soma" />
+                    </p>
+                    <img id="btRespostas" src="img/Botões/Cálculo/Igual.png" class="igual">
+                    <img id="refreshS" src="img/Botões/refresh.png" class="igual" />
+                    <h3 id="outRespostas" class="resposta"></h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="colu col-md-12">
+                <div id="subtracao" style="display:none;">
+                    <h2 class="titulo-game">Subtração</h2>
+                    <img id="num1su" src="" class="img" />
+                    
+                    <img src="img/Botões/Cálculo/Menos.png" class="img sinais" />
+                    
+                    <img id="num2su" src="" class="img" />
+                    <p>
+                        <input type="number" id="inRespostasu" placeholder="Subtração" />
+                    </p>
+                    
+                    <img id="btRespostasu" src="img/Botões/Cálculo/Igual.png" class="igual" />
+                    <img id="refreshSu" src="img/Botões/refresh.png" class="igual"  />
+                    <h3 id="outRespostasu" class="resposta"></h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="colu col-md-12">
+                <div id="multiplicacao" style="display:none;">
+                    <h2 class="titulo-game">Multiplicação</h2>
+                    <img id="num1m" src="" class="img">
+                    
+                    <img src="img/Botões/Cálculo/Multiplicação.png" class="img sinais" />
+
+                    <img id="num2m" src="" class="img">
+                    <p>
+                        <input type="number" id="inRespostam" placeholder="Multiplicação" />
+                    </p>
+                    <img id="btRespostam" src="img/Botões/Cálculo/Igual.png" class="igual" />
+                    <img id="refreshM" src="img/Botões/refresh.png" class="igual" />
+                    <h3 id="outRespostam" class="resposta"></h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="colu col-md-12">
+                <div id="divisao" style="display:none;">
+                    <h2 class="titulo-game">Divisão</h2>
+                    <img id="numP1d" src="" class="img" />
+                    <img id="numS1d" src="" class="img" />
+                    
+                    <img src="img/Botões/Cálculo/Divisão.png" class="img sinais" />
+
+                    <img id="num2d" src="" class="img" />
+                    <p>
+                        <input type="number" id="inRespostad" placeholder="Divisão" />
+                    </p>
+                    <p>
+                        <input type="number" id="inRespostamod" placeholder="Resto" />
+                    </p>
+                    
+                    <img id="btRespostad" src="img/Botões/Cálculo/Igual.png" class="igual"/>
+                    <img id="refreshD" src="img/Botões/refresh.png" class="igual" />
+                    <h3 id="outRespostad"></h3>
+                    <h3 id="outRespostamod" class="resposta"></h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
